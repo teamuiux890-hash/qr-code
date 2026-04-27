@@ -1,0 +1,23 @@
+{
+  "name": "quicktools-hub",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "compromise": "^14.15.0",
+    "compromise-sentences": "^0.3.0",
+    "qrcode": "^1.5.4"
+  }
+}
